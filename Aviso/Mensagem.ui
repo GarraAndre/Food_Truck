@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>168</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #2D2D35;</string>
+  </property>
+  <widget class="QLabel" name="mensagem">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>20</y>
+     <width>281</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>-1</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #FFFFFF;            /* Cor branca idêntica à foto */
+    font-size: 16px;           /* Tamanho grande de destaque */
+    font-weight: 600;          /* Negrito na intensidade exata (Semi-Bold) */
+    qproperty-alignment: 'AlignCenter'; /* Força o texto a ficar centralizado */
+}</string>
+   </property>
+   <property name="text">
+    <string>TextLabel</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="layoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>110</y>
+     <width>191</width>
+     <height>39</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QPushButton" name="confirmar">
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #F4C454, stop:1 #7AD694);
+    border: none;
+    border-radius: 10px;
+    color: #1A1C24; /* Cor do texto escura para dar contraste */
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px;
+}
+
+/* Efeito ao passar o mouse por cima */
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #E5B543, stop:1 #6BC583);
+}</string>
+      </property>
+      <property name="text">
+       <string>OK</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="cancelar">
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #F4C454, stop:1 #7AD694);
+    border: none;
+    border-radius: 10px;
+    color: #1A1C24; /* Cor do texto escura para dar contraste */
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px;
+}
+
+/* Efeito ao passar o mouse por cima */
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #E5B543, stop:1 #6BC583);
+}</string>
+      </property>
+      <property name="text">
+       <string>Cancelar</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1176</width>
+    <height>589</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+background-color: rgb(11, 11, 11);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="frame">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1171</width>
+      <height>561</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame {
+    font-family: &quot;Inter&quot;, &quot;Poppins&quot;, &quot;Segoe UI&quot;, sans-serif;
+    /* ... mantenha o restante do seu código de bordas e fundo aqui ... */
+}
+</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>1171</width>
+       <height>561</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap>../../Users/monit/Downloads/food_truck_login_screen.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QFrame" name="frame_2">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>90</y>
+       <width>431</width>
+       <height>401</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">  border: 2px solid #333333;
+background-color: #2D2D35;
+    border-radius: 20px;
+    background-clip: padding-box;
+</string>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Raised</enum>
+     </property>
+     <widget class="QPushButton" name="Entrar">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>310</y>
+        <width>221</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #F4C454, stop:1 #7AD694);
+    border: none;
+    border-radius: 10px;
+    color: #1A1C24; /* Cor do texto escura para dar contraste */
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px;
+}
+
+/* Efeito ao passar o mouse por cima */
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #E5B543, stop:1 #6BC583);
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Entrar</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>160</y>
+        <width>211</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    color: #FFFFFF;            /* Cor branca idêntica à foto */
+    font-size: 24px;           /* Tamanho grande de destaque */
+    font-weight: 600;          /* Negrito na intensidade exata (Semi-Bold) */
+    qproperty-alignment: 'AlignCenter'; /* Força o texto a ficar centralizado */
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Acesse o sistema</string>
+      </property>
+     </widget>
+     <widget class="QSplitter" name="splitter">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>230</y>
+        <width>311</width>
+        <height>66</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Vertical</enum>
+      </property>
+      <widget class="QLineEdit" name="usuario">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit, QTextEdit {
+    border: 2px solid #555555;        /* Borda cinza que destaca no fundo escuro */
+    border-radius: 12px;              /* Arredondamento combinando com o do seu card */
+    padding: 5px 12px;                /* Afasta o texto digitado da borda */
+    background-color: #2D2D35;        /* Tom de cinza um pouco mais claro que o card */
+    color: #FFFFFF;                   /* Texto digitado em branco para dar leitura */
+    font-size: 14px;                  /* Tamanho confortável para digitar */
+}
+
+/* Efeito quando o usuário clica para digitar */
+QLineEdit:focus, QTextEdit:focus {
+    border: 2px solid #FFA500;        /* Borda laranja cor de hambúrguer/queijo ao focar! */
+    background-color: #353540;        /* Fundo clareia levemente ao clicar */
+}
+/* Customiza a cor do texto de dica antes do usuário digitar */
+QLineEdit::placeholder {
+    color: #888888; /* Altere para a cor que preferir (cinza médio) */
+    font-style: italic; /* Opcional: deixa o texto em itálico */
+}
+
+
+</string>
+       </property>
+       <property name="placeholderText">
+        <string>Usuário</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="senha">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit, QTextEdit {
+    border: 2px solid #555555;        /* Borda cinza que destaca no fundo escuro */
+    border-radius: 12px;              /* Arredondamento combinando com o do seu card */
+    padding: 5px 12px;                /* Afasta o texto digitado da borda */
+    background-color: #2D2D35;        /* Tom de cinza um pouco mais claro que o card */
+    color: #FFFFFF;                   /* Texto digitado em branco para dar leitura */
+    font-size: 14px;                  /* Tamanho confortável para digitar */
+}
+
+/* Efeito quando o usuário clica para digitar */
+QLineEdit:focus, QTextEdit:focus {
+    border: 2px solid #FFA500;        /* Borda laranja cor de hambúrguer/queijo ao focar! */
+    background-color: #353540;        /* Fundo clareia levemente ao clicar */
+}
+
+</string>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Password</enum>
+       </property>
+       <property name="placeholderText">
+        <string>Senha</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1176</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
